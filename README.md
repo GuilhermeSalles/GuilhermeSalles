@@ -74,12 +74,33 @@
 |---------|-----------|-------|
 | [🧩 MS-JAVA](https://github.com/GuilhermeSalles/MS-JAVA) | Ecossistema de microsserviços com Eureka, Gateway (Zuul), Ribbon, OpenFeign e Hystrix | Java · Spring Cloud |
 | [🛒 Java E-commerce](https://github.com/GuilhermeSalles/Java-Ecommerce) | Backend robusto para vendas escaláveis | Java · Spring Boot · JPA |
-| [🍕 Tomas BigPizza](https://github.com/GuilhermeSalles/Tomas-BigPizza) | Sistema de pedidos para pizzarias | Java · Spring Boot |
-| [📅 Agenda de Lives](https://github.com/GuilhermeSalles/Agenda-de-Lives) | Gerenciamento e agendamento de transmissões ao vivo | Java · Spring · React |
-| [🎮 DS List Front](https://github.com/GuilhermeSalles/DS-List-Front) | Interface para listagem de games integrada a API | React · TypeScript |
+| [🍪 Cookieland](https://cookieland.uk/) | E-commerce completo para cookie shop na Irlanda do Norte | React · Node |
+| [🛍 Bewear](https://bewear-bootcamp-indol.vercel.app/) | UI/UX moderno com componentes escaláveis (bootcamp) | React · CSS Modules |
 | [🗂 DS List](https://github.com/GuilhermeSalles/DSList) | Backend completo para gerenciamento de listas de jogos | Java · Spring Boot · PostgreSQL |
 
 > 🔎 Veja o portfólio completo em **[guilhermesalles.github.io](https://guilhermesalles.github.io/)**
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GuilhermeSalles&theme=dracula" alt="Profile Details"/>
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GuilhermeSalles&theme=dracula" alt="Repos per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GuilhermeSalles&theme=dracula" alt="Most Commit Language"/>
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GuilhermeSalles&theme=dracula" alt="Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GuilhermeSalles&theme=dracula&utcOffset=-3" alt="Productive Time"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GuilhermeSalles&theme=dracula&hide_border=true&area=true" alt="Activity Graph"/>
+</div>
 
 ---
 
