@@ -4,6 +4,12 @@ Respondo por sistemas do Governo de Goiás, da arquitetura à produção. Gosto 
 
 **[Portfólio](https://guilhermesalles.github.io/)** · [Portfolio in English](https://guilhermesalles.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/guilhermebaltazar-v/) · [WhatsApp](https://wa.me/5519983223688) · [E-mail](mailto:guibaltazarvs@gmail.com)
 
+## Sobre mim
+
+Programo em Java desde 2019 e comecei na área como estagiário, em Campinas. Passei por suporte e análise de sistemas, e em cinco anos cheguei a responsável técnico. Sou formado em Ciência da Computação pela UNIP.
+
+Participo das reuniões com o cliente, procuro entender o que atrapalha o dia dele e explico sem complicar. Quando vejo que um requisito pode melhorar, eu falo antes de virar código.
+
 ## Meu trabalho hoje
 
 Pela Cast Group, presto serviço para a Superintendência de Tecnologia de Goiás, atendendo a Secretaria da Economia.
@@ -11,6 +17,46 @@ Pela Cast Group, presto serviço para a Superintendência de Tecnologia de Goiá
 - **Conversão de Renda:** sou o responsável, e é no que trabalho agora. Lá resolvi um problema de N+1 que pesava no desempenho com grande volume de dados.
 - **CPP, Controle de Protesto por PAT:** responsável técnico, da arquitetura às pipelines de entrega no GitLab.
 - **DIVAT, dívida ativa:** participei do painel de seleção e fiz a tela de inscrição manual.
+
+## Como eu evito o N+1
+
+É como ir ao mercado uma vez para cada item da lista, em vez de trazer tudo em uma viagem só. Uma consulta traz os pedidos e, depois, cada pedido dispara mais uma para buscar o cliente.
+
+**Com N+1:** 1.000 pedidos, até 1.001 consultas.
+
+```java
+List<Pedido> pedidos = dao.buscarPorLote(lote);
+
+for (Pedido p : pedidos) {
+    enviar(p, p.getCliente().getNome()); // mais 1 consulta para cada cliente
+}
+```
+
+**Sem N+1:** 1.000 pedidos, 1 consulta.
+
+```java
+public List<Pedido> buscarPorLote(Long lote) {
+    return em.createQuery("""
+            select p from Pedido p
+            join fetch p.cliente
+            where p.lote.id = :lote
+            """, Pedido.class)
+        .setParameter("lote", lote)
+        .getResultList();
+}
+```
+
+<details>
+<summary><b>Como descubro, e onde tomo cuidado</b></summary>
+
+- **Como descubro:** ligo o log de SQL e conto as consultas. Se o número cresce junto com a lista, é N+1.
+- **Quando uso DTO:** se preciso só de algumas colunas para leitura, trago apenas elas.
+- **Com paginação:** join fetch em uma lista pode trazer tudo para a memória. Aí busco primeiro os ids da página e depois os dados.
+- **Na gravação:** o writer do Spring Batch grava o bloco inteiro junto, e não de um em um.
+
+</details>
+
+A explicação completa, com o writer, está no [portfólio](https://guilhermesalles.github.io/#n1).
 
 ## Projetos
 
@@ -20,13 +66,34 @@ Pela Cast Group, presto serviço para a Superintendência de Tecnologia de Goiá
 | [E-commerce em Java](https://github.com/GuilhermeSalles/Java-Ecommerce) | Loja com catálogo, checkout e painel de gestão | Java, Spring Boot, PostgreSQL, Docker |
 | [DSList](https://github.com/GuilhermeSalles/DSList) | Listas de jogos que você reordena arrastando, com [tela em React](https://github.com/GuilhermeSalles/DS-List-Front) | Java, Spring Boot, PostgreSQL, React |
 | [Folha de pagamento](https://github.com/GuilhermeSalles/MS-JAVA) | Quatro serviços com descoberta, gateway, balanceamento e plano B para falhas | Java, Spring Cloud |
+| [Agenda de lives](https://github.com/GuilhermeSalles/Agenda-de-Lives) | API REST para agendar e consultar transmissões por data | Java, Spring Boot, PostgreSQL |
 | [Cookieland](https://cookieland.uk/) | Site, pedidos e painel de uma loja de cookies na Irlanda do Norte | PHP, MySQL, JavaScript |
 | [Bewear](https://bewear-bootcamp-indol.vercel.app/) | Loja de roupas feita em bootcamp, do login ao checkout | Next.js, TypeScript, Drizzle |
 
 ## Tecnologias
 
-**No trabalho:** Java, Spring Boot, Spring Batch, Hibernate, Oracle, GitLab CI/CD, Kibana e testes unitários.
+| | |
+| --- | --- |
+| **No trabalho** | Java, Spring Boot, Spring Batch, Hibernate, Oracle, GitLab CI/CD, Kibana, testes unitários |
+| **Em projetos e estudos** | PostgreSQL, Apache Kafka, Spring Cloud, Docker, Node.js, Prisma, PHP, Laravel |
+| **Na tela** | React, Next.js, TypeScript, Tailwind CSS |
 
-**Em projetos e estudos:** PostgreSQL, Apache Kafka, Spring Cloud, Docker, React, Next.js, TypeScript, Node.js, Prisma, PHP e Laravel.
+Uso IA generativa com cuidado: eu defino a arquitetura, e todo código passa por revisão humana e testes.
 
-Um exemplo de como eu penso em desempenho: [como eu evito o N+1](https://guilhermesalles.github.io/#n1).
+## No LinkedIn, escrevi sobre
+
+- [Otimização com Spring Batch](https://www.linkedin.com/feed/update/urn:li:activity:7420208988769882114/)
+- [E-commerce em Java](https://www.linkedin.com/feed/update/urn:li:activity:7433136665193463809/)
+- [DSList, da API à tela](https://www.linkedin.com/feed/update/urn:li:activity:7266118302643408897/)
+- [Agenda de lives](https://www.linkedin.com/feed/update/urn:li:activity:7267951969430876160/)
+
+## Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GuilhermeSalles/GuilhermeSalles/output/cobrinha-escura.svg">
+  <img src="https://raw.githubusercontent.com/GuilhermeSalles/GuilhermeSalles/output/cobrinha-clara.svg" width="100%" alt="Cobrinha percorrendo o gráfico das minhas contribuições no GitHub">
+</picture>
+
+---
+
+Precisa de alguém para assumir o seu backend? [Me chame no WhatsApp](https://wa.me/5519983223688) ou [mande um e-mail](mailto:guibaltazarvs@gmail.com).
