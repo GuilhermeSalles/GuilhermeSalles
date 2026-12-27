@@ -6,7 +6,9 @@ Respondo por sistemas do Governo de Goiás, da arquitetura à produção. Gosto 
 
 ## Sobre mim
 
-Programo em Java desde 2019 e comecei na área como estagiário, em Campinas. Passei por suporte e análise de sistemas, onde desenvolvi sozinho o controle de patrimônio e o ponto eletrônico da FUMEC. Em cinco anos cheguei a responsável técnico. Sou formado em Ciência da Computação pela UNIP.
+Programo em Java desde 2019 e comecei na área como estagiário, em Campinas. Passei por suporte e análise de sistemas, onde desenvolvi sozinho o controle de patrimônio e o ponto eletrônico da FUMEC e orientei estagiários. Em cinco anos cheguei a responsável técnico. Sou formado em Ciência da Computação pela UNIP.
+
+Em 2019 cheguei ao 10º lugar do ranking do Capture the Flag, site da Hacker Security em que o desafio é achar a falha de um sistema. É a base do cuidado que tenho hoje com vazamento de dados.
 
 Participo das reuniões com o cliente, procuro entender o que atrapalha o dia dele e explico sem complicar. Quando vejo que um requisito pode melhorar, eu falo antes de virar código.
 
@@ -17,6 +19,7 @@ Pela Cast Group, presto serviço para a Superintendência de Tecnologia de Goiá
 - **Conversão de Renda:** sou o responsável, e é no que trabalho agora. Lá resolvi um problema de N+1 que pesava no desempenho com grande volume de dados.
 - **CPP, Controle de Protesto por PAT:** reúne os autos já inscritos em dívida ativa, gera os lotes e envia para os cartórios, que fazem a cobrança. Sou o responsável técnico. Refiz uma rotina que processa mais de 100 mil autos por dia: ela levava 7 horas e passou a levar 2h40.
 - **DIVAT, dívida ativa:** participei do painel de seleção e fiz a tela de inscrição manual.
+- **Modernização:** levo dados do Adabas para o Oracle, com rotinas agendadas em Java Batch.
 
 ## Como eu evito o N+1
 
@@ -74,7 +77,7 @@ A explicação completa, com o writer, está no [portfólio](https://guilhermesa
 
 | | |
 | --- | --- |
-| **No trabalho** | Java, Spring, Java Batch, Hibernate, JBoss, WebLogic, Oracle, GitLab CI/CD, Kibana, testes unitários |
+| **No trabalho** | Java, Spring, Java Batch, Hibernate, JBoss, WebLogic, Oracle, Adabas, GitLab CI/CD, Kibana, testes unitários |
 | **Em projetos e estudos** | Spring Boot, Spring Batch, Spring Cloud, PostgreSQL, Apache Kafka, Docker, Kubernetes, Node.js, Prisma, PHP, Laravel |
 | **Na tela** | React, Next.js, TypeScript, Tailwind CSS |
 
