@@ -6,7 +6,7 @@ Respondo por sistemas do Governo de Goiás, da arquitetura à produção. Gosto 
 
 ## Sobre mim
 
-Programo em Java desde 2019 e comecei na área como estagiário, em Campinas. Passei por suporte e análise de sistemas, e em cinco anos cheguei a responsável técnico. Sou formado em Ciência da Computação pela UNIP.
+Programo em Java desde 2019 e comecei na área como estagiário, em Campinas. Passei por suporte e análise de sistemas, onde desenvolvi sozinho o controle de patrimônio e o ponto eletrônico da FUMEC. Em cinco anos cheguei a responsável técnico. Sou formado em Ciência da Computação pela UNIP.
 
 Participo das reuniões com o cliente, procuro entender o que atrapalha o dia dele e explico sem complicar. Quando vejo que um requisito pode melhorar, eu falo antes de virar código.
 
@@ -15,7 +15,7 @@ Participo das reuniões com o cliente, procuro entender o que atrapalha o dia de
 Pela Cast Group, presto serviço para a Superintendência de Tecnologia de Goiás, atendendo a Secretaria da Economia.
 
 - **Conversão de Renda:** sou o responsável, e é no que trabalho agora. Lá resolvi um problema de N+1 que pesava no desempenho com grande volume de dados.
-- **CPP, Controle de Protesto por PAT:** reúne os autos já inscritos em dívida ativa, gera os lotes e envia para os cartórios, que fazem a cobrança. Sou o responsável técnico, da arquitetura às pipelines de entrega no GitLab.
+- **CPP, Controle de Protesto por PAT:** reúne os autos já inscritos em dívida ativa, gera os lotes e envia para os cartórios, que fazem a cobrança. Sou o responsável técnico. Refiz uma rotina que processa mais de 100 mil autos por dia: ela levava 7 horas e passou a levar 2h40.
 - **DIVAT, dívida ativa:** participei do painel de seleção e fiz a tela de inscrição manual.
 
 ## Como eu evito o N+1
@@ -52,7 +52,7 @@ public List<Pedido> buscarPorLote(Long lote) {
 - **Como descubro:** ligo o log de SQL e conto as consultas. Se o número cresce junto com a lista, é N+1.
 - **Quando uso DTO:** se preciso só de algumas colunas para leitura, trago apenas elas.
 - **Com paginação:** join fetch em uma lista pode trazer tudo para a memória. Aí busco primeiro os ids da página e depois os dados.
-- **Na gravação:** o writer do Spring Batch grava o bloco inteiro junto, e não de um em um.
+- **Na gravação:** o writer do Java Batch grava o bloco inteiro junto, e não de um em um.
 
 </details>
 
@@ -74,8 +74,8 @@ A explicação completa, com o writer, está no [portfólio](https://guilhermesa
 
 | | |
 | --- | --- |
-| **No trabalho** | Java, Spring Boot, Spring Batch, Hibernate, Oracle, GitLab CI/CD, Kibana, testes unitários |
-| **Em projetos e estudos** | PostgreSQL, Apache Kafka, Spring Cloud, Docker, Node.js, Prisma, PHP, Laravel |
+| **No trabalho** | Java, Spring, Java Batch, Hibernate, JBoss, WebLogic, Oracle, GitLab CI/CD, Kibana, testes unitários |
+| **Em projetos e estudos** | Spring Boot, Spring Batch, Spring Cloud, PostgreSQL, Apache Kafka, Docker, Kubernetes, Node.js, Prisma, PHP, Laravel |
 | **Na tela** | React, Next.js, TypeScript, Tailwind CSS |
 
 Uso IA generativa com cuidado: eu defino a arquitetura, e todo código passa por revisão humana e testes.
