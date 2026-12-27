@@ -2,7 +2,7 @@
 
 Respondo por sistemas do Governo de Goiás, da arquitetura à produção. Gosto de assumir o problema inteiro, ajudar o time e responder pelo resultado.
 
-**[Portfólio](https://guilhermesalles.github.io/)** · [Portfolio in English](https://guilhermesalles.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/guilhermebaltazar-v/) · [WhatsApp](https://wa.me/5519983223688) · [E-mail](mailto:guibaltazarvs@gmail.com)
+**[Portfólio](https://guilhermesalles.github.io/)** · [Portfolio in English](https://guilhermesalles.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/guilhermebaltazar-v/) · [WhatsApp](https://wa.me/5519983223688) · [E-mail](mailto:guibaltazarvs@hotmail.com)
 
 ## Sobre mim
 
@@ -15,7 +15,7 @@ Participo das reuniões com o cliente, procuro entender o que atrapalha o dia de
 Pela Cast Group, presto serviço para a Superintendência de Tecnologia de Goiás, atendendo a Secretaria da Economia.
 
 - **Conversão de Renda:** sou o responsável, e é no que trabalho agora. Lá resolvi um problema de N+1 que pesava no desempenho com grande volume de dados.
-- **CPP, Controle de Protesto por PAT:** responsável técnico, da arquitetura às pipelines de entrega no GitLab.
+- **CPP, Controle de Protesto por PAT:** reúne os autos já inscritos em dívida ativa, gera os lotes e envia para os cartórios, que fazem a cobrança. Sou o responsável técnico, da arquitetura às pipelines de entrega no GitLab.
 - **DIVAT, dívida ativa:** participei do painel de seleção e fiz a tela de inscrição manual.
 
 ## Como eu evito o N+1
@@ -96,4 +96,4 @@ Uso IA generativa com cuidado: eu defino a arquitetura, e todo código passa por
 
 ---
 
-Precisa de alguém para assumir o seu backend? [Me chame no WhatsApp](https://wa.me/5519983223688) ou [mande um e-mail](mailto:guibaltazarvs@gmail.com).
+Precisa de alguém para assumir o seu backend? [Me chame no WhatsApp](https://wa.me/5519983223688) ou [mande um e-mail](mailto:guibaltazarvs@hotmail.com).
